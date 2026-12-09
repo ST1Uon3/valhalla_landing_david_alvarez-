@@ -33,6 +33,10 @@
     /* Tarjetas e imagen de "Nosotros" */
 }
 
+* {
+    box-sizing: border-box;
+}
+
 /* Aplicación base en todo el sitio */
 body {
     margin: 0;
@@ -40,4 +44,76 @@ body {
     font-weight: var(--font-weight-regular);
     background-color: var(--color-bg);
     color: var(--color-text);
+}
+
+.navbar {
+    width: 100%;
+    padding: 1rem 1.5rem;
+    /* Usa 1rem 0 si lo quieres pegado al 100% al borde de la ventana */
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1.5rem;
+}
+
+.desarrollo {
+    margin: 0;
+    font-size: 1.25rem;
+    font-weight: var(--font-weight-bold);
+    line-height: 1.2;
+    display: inline-block;
+    background: linear-gradient(90deg, var(--color-text) 0%, var(--color-accent) 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+}
+
+#inicio {
+    background-color: var(--color-bg);
+    font-family: var(--font-sans);
+    border-bottom: 1px solid var(--color-surface);
+}
+
+.navbar {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 1rem 1.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 1.5rem;
+    flex-wrap: wrap;
+}
+
+.navbar a {
+    color: var(--color-muted);
+    font-size: 0.95rem;
+    font-weight: var(--font-weight-medium);
+    text-decoration: none;
+    transition: color 0.2s ease, background-color 0.2s ease;
+}
+
+.navbar a:hover,
+.navbar a:focus-visible {
+    color: var(--color-text);
+}
+
+.navbar a.nav-cta {
+    background-color: var(--color-accent);
+    color: var(--color-on-accent);
+    font-weight: var(--font-weight-semibold);
+    padding: 0.55rem 1.15rem;
+    border-radius: var(--radius-pill);
+}
+
+.navbar a.nav-cta:hover,
+.navbar a.nav-cta:focus-visible {
+    color: var(--color-on-accent);
+    opacity: 0.9;
 }
