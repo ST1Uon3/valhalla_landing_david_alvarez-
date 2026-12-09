@@ -668,6 +668,61 @@ body {
     font-size: 0.85rem;
 }
 
+html {
+    scroll-behavior: smooth;
+}
+
+.testimonio-card {
+    scroll-margin-top: 5rem;
+}
+
+.testimonios-indicadores {
+    margin-top: 2rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.85rem;
+}
+
+.indicador-circulo {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background-color: var(--color-surface);
+    color: var(--color-muted);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    text-decoration: none;
+    font-family: var(--font-sans);
+    font-size: 0.9rem;
+    font-weight: var(--font-weight-semibold);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease, transform 0.2s ease;
+}
+
+.indicador-circulo:hover,
+.indicador-circulo:focus-visible {
+    color: var(--color-text);
+    border-color: var(--color-accent);
+    transform: translateY(-2px);
+}
+
+#testimonios:has(#testimonial-1:target) a[href="#testimonial-1"],
+#testimonios:has(#testimonial-2:target) a[href="#testimonial-2"],
+#testimonios:has(#testimonial-3:target) a[href="#testimonial-3"] {
+    background-color: var(--color-accent);
+    color: var(--color-on-accent);
+    border-color: var(--color-accent);
+}
+
+#testimonial-1:target,
+#testimonial-2:target,
+#testimonial-3:target {
+    border-color: var(--color-accent);
+    box-shadow: 0 0 0 1px var(--color-accent);
+}
+
 @media (max-width: 900px) {
     .testimonios-grid {
         grid-template-columns: 1fr;
