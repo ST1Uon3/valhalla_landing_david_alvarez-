@@ -1,3 +1,6 @@
+/* ==========================================================================
+   1. FUENTES Y VARIABLES GLOBALES (:root)
+   ========================================================================== */
 @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
 
 :root {
@@ -33,11 +36,14 @@
     /* Tarjetas e imagen de "Nosotros" */
 }
 
+/* ==========================================================================
+   2. ESTILOS BASE DEL DOCUMENTO (body y reset general)
+   Modifica: estructura general de todo el <body>
+   ========================================================================== */
 * {
     box-sizing: border-box;
 }
 
-/* Aplicación base en todo el sitio */
 body {
     margin: 0;
     font-family: var(--font-sans);
@@ -46,14 +52,46 @@ body {
     color: var(--color-text);
 }
 
+/* ==========================================================================
+   3. ENCABEZADO Y NAVEGACIÓN (#inicio / .navbar)
+   Modifica: barra superior, marca/título (.desarrollo) y enlaces (.nav-links)
+   ========================================================================== */
+#inicio {
+    background-color: var(--color-bg);
+    font-family: var(--font-sans);
+    border-bottom: 1px solid var(--color-surface);
+}
+
 .navbar {
+    max-width: 1200px;
     width: 100%;
+    margin: 0 auto;
     padding: 1rem 1.5rem;
-    /* Usa 1rem 0 si lo quieres pegado al 100% al borde de la ventana */
     display: flex;
     align-items: center;
     justify-content: space-between;
     gap: 1.5rem;
+    flex-wrap: wrap;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+    flex-wrap: wrap;
+}
+
+.navbar a.desarrollo {
+    margin: 0;
+    font-size: 1.25rem;
+    font-weight: var(--font-weight-bold);
+    line-height: 1.2;
+    display: inline-block;
+    background: linear-gradient(90deg, var(--color-text) 0%, var(--color-accent) 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    -webkit-text-fill-color: transparent;
 }
 
 .desarrollo {
@@ -66,29 +104,6 @@ body {
     -webkit-background-clip: text;
     background-clip: text;
     color: transparent;
-}
-
-.nav-links {
-    display: flex;
-    align-items: center;
-    gap: 1.5rem;
-}
-
-#inicio {
-    background-color: var(--color-bg);
-    font-family: var(--font-sans);
-    border-bottom: 1px solid var(--color-surface);
-}
-
-.navbar {
-    max-width: 1200px;
-    margin: 0 auto;
-    padding: 1rem 1.5rem;
-    display: flex;
-    align-items: center;
-    justify-content: flex-end;
-    gap: 1.5rem;
-    flex-wrap: wrap;
 }
 
 .navbar a {
@@ -118,8 +133,10 @@ body {
     opacity: 0.9;
 }
 
-
-
+/* ==========================================================================
+   4. HERO / SUSCRIPCIÓN INICIAL (.titulo-nosotros, .descripcion-nosotros, .form-suscripcion)
+   Modifica: encabezado principal, texto introductorio y formulario tipo cápsula
+   ========================================================================== */
 .titulo-nosotros {
     font-family: var(--font-sans);
     font-weight: var(--font-weight-bold);
@@ -200,8 +217,10 @@ body {
     transform: scale(0.98);
 }
 
-
-
+/* ==========================================================================
+   5. SECCIÓN NOSOTROS (#nosotros / .nosotros-section)
+   Modifica: bloque de texto, botón de enlace (.nosotros-link) e imagen (.nosotros-img)
+   ========================================================================== */
 .nosotros-section {
     max-width: 1200px;
     margin: 4rem auto;
@@ -289,9 +308,10 @@ body {
     }
 }
 
-
-
-
+/* ==========================================================================
+   6. SECCIÓN SERVICIOS (#servicios / .servicios-section)
+   Modifica: título/párrafo de servicios y lista vertical de ítems (.servicios-lista)
+   ========================================================================== */
 .servicios-section {
     max-width: 1200px;
     margin: 4rem auto;
@@ -365,9 +385,10 @@ body {
     }
 }
 
-
-
-
+/* ==========================================================================
+   7. SECCIÓN FAQ Y CONTACTO (#faq / .faq-section)
+   Modifica: acordeones (<details>/<summary>) y bloque de contacto con formulario (.faq-contacto)
+   ========================================================================== */
 .faq-section {
     max-width: 1200px;
     margin: 4rem auto;
@@ -543,8 +564,10 @@ body {
     }
 }
 
-
-
+/* ==========================================================================
+   8. SECCIÓN TESTIMONIOS (#testimonios / .testimonios-section)
+   Modifica: encabezado, cuadrícula de tarjetas (.testimonios-grid) y avatar (.testimonio-avatar)
+   ========================================================================== */
 .testimonios-section {
     max-width: 1200px;
     margin: 4rem auto;
@@ -651,8 +674,10 @@ body {
     }
 }
 
-
-
+/* ==========================================================================
+   9. PIE DE PÁGINA (.site-footer)
+   Modifica: derechos (.footer-copy), enlaces (.footer-nav) y botón subir (.footer-top)
+   ========================================================================== */
 .site-footer {
     max-width: 1200px;
     margin: 4rem auto 0 auto;
