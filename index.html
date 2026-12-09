@@ -6,6 +6,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Valhalla</title>
 
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
     <link rel="stylesheet" href="css/styles.css">
 </head>
 
@@ -95,7 +97,7 @@
 
     <section id="faq" class="faq-section">
         <div class="faq-columna">
-            <h2 class="faq-titulo">Preguntas frecuentes</h2>
+            <h2 id="preguntas" class="faq-titulo">Preguntas frecuentes</h2>
 
             <details class="faq-item">
                 <summary class="faq-pregunta">¿Cómo me registro en el servicio?</summary>
@@ -185,6 +187,80 @@
                     </div>
                 </div>
             </article>
+        </div>
+    </section>
+
+     <section id="precios" class="py-5">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="fw-bold">Planes de auditoría</h2>
+                <p class="text-secondary mb-0">Precios transparentes por repositorio al mes.</p>
+            </div>
+
+            <div class="row g-4 align-items-stretch">
+                <!-- Plan Básico -->
+                <div class="col-12 col-md-4">
+                    <div class="card h-100 bg-dark text-white border-secondary">
+                        <div class="card-body d-flex flex-column p-4">
+                            <h3 class="card-title h5 fw-bold">Básico</h3>
+                            <p class="display-6 fw-bold my-3">
+                                40 USD <span class="fs-6 fw-normal text-secondary">/ repo / mes</span>
+                            </p>
+                            <ul class="list-unstyled flex-grow-1 mb-4">
+                                <li class="mb-2">✓ Análisis estático de código y dependencias</li>
+                                <li class="mb-2">✓ Detección de vulnerabilidades críticas</li>
+                                <li class="mb-2">✓ Reporte mensual con priorización</li>
+                            </ul>
+                            <a href="#faq" class="btn btn-outline-light rounded-pill w-100 fw-semibold">
+                                Elegir Básico
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Plan Pro (Destacado) -->
+                <div class="col-12 col-md-4">
+                    <div class="card h-100 bg-dark text-white border-success border-2 shadow">
+                        <div class="card-body d-flex flex-column p-4">
+                            <div class="d-flex justify-content-between align-items-center">
+                                <h3 class="card-title h5 fw-bold mb-0">Pro</h3>
+                                <span class="badge rounded-pill text-bg-success">Destacado</span>
+                            </div>
+                            <p class="display-6 fw-bold my-3">
+                                70 USD <span class="fs-6 fw-normal text-secondary">/ repo / mes</span>
+                            </p>
+                            <ul class="list-unstyled flex-grow-1 mb-4">
+                                <li class="mb-2">✓ Todo lo del plan Básico</li>
+                                <li class="mb-2">✓ Revisión humana de arquitectura y deuda técnica</li>
+                                <li class="mb-2">✓ Controles de calidad en cada versión</li>
+                            </ul>
+                            <a href="#faq" class="btn btn-success rounded-pill w-100 fw-semibold">
+                                Elegir Pro
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Plan Empresa -->
+                <div class="col-12 col-md-4">
+                    <div class="card h-100 bg-dark text-white border-secondary">
+                        <div class="card-body d-flex flex-column p-4">
+                            <h3 class="card-title h5 fw-bold">Empresa</h3>
+                            <p class="display-6 fw-bold my-3">
+                                110 USD <span class="fs-6 fw-normal text-secondary">/ repo / mes</span>
+                            </p>
+                            <ul class="list-unstyled flex-grow-1 mb-4">
+                                <li class="mb-2">✓ Auditoría continua y analítica de rendimiento</li>
+                                <li class="mb-2">✓ Auditor asignado y revisión conjunta de hallazgos</li>
+                                <li class="mb-2">✓ Soporte prioritario para equipos y áreas de TI</li>
+                            </ul>
+                            <a href="#faq" class="btn btn-outline-light rounded-pill w-100 fw-semibold">
+                                Elegir Empresa
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
         </div>
     </section>
 
