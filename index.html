@@ -91,62 +91,77 @@
         </ul>
     </section>
 
-    <section id="faq">
-        <h2>Preguntas frecuentes</h2>
 
-        <details>
-            <summary>¿Cómo me registro en el servicio?</summary>
-            <p>Déjanos tu correo y un asesor te contactará en menos de 24 horas.</p>
-        </details>
 
-        <details>
-            <summary>¿Qué debo preparar antes de empezar?</summary>
-            <p>Acceso de lectura a tu repositorio y una breve descripción de tu producto.</p>
-        </details>
+    <section id="faq" class="faq-section">
+        <div class="faq-columna">
+            <h2 class="faq-titulo">Preguntas frecuentes</h2>
 
-        <details>
-            <summary>¿Mi empresa necesita un equipo técnico propio?</summary>
-            <p>No. Nuestro reporte está pensado para que cualquier persona del negocio entienda las prioridades.</p>
-        </details>
+            <details class="faq-item">
+                <summary class="faq-pregunta">¿Cómo me registro en el servicio?</summary>
+                <p class="faq-respuesta">
+                    Déjanos tu correo y un asesor te contactará en menos de 24 horas.
+                </p>
+            </details>
 
-        <div>
-            <h2>¿Cómo podemos ayudarte?</h2>
-            <p>Suscríbete a nuestro boletín y recibe novedades sobre seguridad y buenas prácticas.</p>
+            <details class="faq-item">
+                <summary class="faq-pregunta">¿Qué debo preparar antes de empezar?</summary>
+                <p class="faq-respuesta">
+                    Acceso de lectura a tu repositorio y una breve descripción de tu producto.
+                </p>
+            </details>
 
-            <form action="#" method="post">
-                <label for="newsletter-email">Correo electrónico</label>
-                <input type="email" id="newsletter-email" name="email" placeholder="tu@correo.com" required>
-                <button type="submit">Suscribirme</button>
-            </form>
+            <details class="faq-item">
+                <summary class="faq-pregunta">¿Mi empresa necesita un equipo técnico propio?</summary>
+                <p class="faq-respuesta">
+                    No. Nuestro reporte está pensado para que cualquier persona del negocio entienda las prioridades.
+                </p>
+            </details>
         </div>
 
-        <section id="testimonios" aria-label="Testimonios">
-            <p>Testimonios</p>
-            <h2>Lo que dicen nuestros clientes</h2>
+        <div class="faq-contacto">
+            <h2 class="faq-subtitulo">¿Cómo podemos ayudarte?</h2>
+            <p class="faq-desc">
+                Suscríbete a nuestro boletín y recibe novedades sobre seguridad y buenas prácticas.
+            </p>
 
-            <article>
-                <blockquote>
-                    <p>"Encontraron en una semana problemas que llevábamos meses sin ver. El reporte fue clarísimo."</p>
-                </blockquote>
-                <p><strong>Amelia Ortiz</strong>, Gerente general</p>
-            </article>
+            <form action="#" method="post" class="faq-form">
+                <label for="newsletter-email" class="sr-only">Correo electrónico</label>
+                <div class="faq-capsula">
+                    <input type="email" id="newsletter-email" name="email" placeholder="tu@correo.com" required>
+                    <button type="submit" class="faq-btn">Suscribirme</button>
+                </div>
+            </form>
+        </div>
+    </section>
 
-            <article>
-                <blockquote>
-                    <p>"Su revisión nos ayudó a lanzar la nueva versión sin incidentes. Ahora auditamos cada trimestre."
-                    </p>
-                </blockquote>
-                <p><strong>Jacobo Restrepo</strong>, CTO</p>
-            </article>
+    <section id="testimonios" aria-label="Testimonios">
+        <p>Testimonios</p>
+        <h2>Lo que dicen nuestros clientes</h2>
 
-            <article>
-                <blockquote>
-                    <p>"Por fin un reporte técnico que todo el equipo entiende. Las prioridades quedaron claras desde el
-                        día uno."</p>
-                </blockquote>
-                <p><strong>Mariana Quintero</strong>, Líder de producto</p>
-            </article>
-        </section>
+        <article>
+            <blockquote>
+                <p>"Encontraron en una semana problemas que llevábamos meses sin ver. El reporte fue clarísimo."</p>
+            </blockquote>
+            <p><strong>Amelia Ortiz</strong>, Gerente general</p>
+        </article>
+
+        <article>
+            <blockquote>
+                <p>"Su revisión nos ayudó a lanzar la nueva versión sin incidentes. Ahora auditamos cada trimestre."
+                </p>
+            </blockquote>
+            <p><strong>Jacobo Restrepo</strong>, CTO</p>
+        </article>
+
+        <article>
+            <blockquote>
+                <p>"Por fin un reporte técnico que todo el equipo entiende. Las prioridades quedaron claras desde el
+                    día uno."</p>
+            </blockquote>
+            <p><strong>Mariana Quintero</strong>, Líder de producto</p>
+        </article>
+    </section>
     </section>
 
     <footer>
