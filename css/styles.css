@@ -1,0 +1,43 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+:root {
+    /* Colores */
+    --color-bg: #0D121C;
+    /* Fondo general */
+    --color-surface: #1C2333;
+    /* Tarjetas de testimonios */
+    --color-footer: #1E293B;
+    /* Pie de página */
+    --color-accent: #D6F98A;
+    /* Botones, íconos, etiquetas, título destacado */
+    --color-text: #FFFFFF;
+    /* Títulos y texto principal */
+    --color-muted: #8A93A6;
+    /* Párrafos secundarios */
+    --color-on-accent: #0D121C;
+    /* Texto sobre fondo lima */
+    --color-error: #FF6B6B;
+    /* Campo de correo inválido */
+
+    /* Tipografía */
+    --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    --font-weight-regular: 400;
+    --font-weight-medium: 500;
+    --font-weight-semibold: 600;
+    --font-weight-bold: 700;
+
+    /* Bordes (Border radius) */
+    --radius-pill: 999px;
+    /* Botones, inputs, etiquetas */
+    --radius-card: 24px;
+    /* Tarjetas e imagen de "Nosotros" */
+}
+
+/* Aplicación base en todo el sitio */
+body {
+    margin: 0;
+    font-family: var(--font-sans);
+    font-weight: var(--font-weight-regular);
+    background-color: var(--color-bg);
+    color: var(--color-text);
+}
